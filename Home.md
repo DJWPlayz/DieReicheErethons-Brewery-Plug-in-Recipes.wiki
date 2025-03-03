@@ -2,7 +2,7 @@ Welcome to the DieReicheErethons-Brewery-Plug-in-Recipes wiki! Here we will be p
 
 DieReicheErethons Brewery Plug-in: https://github.com/DieReicheErethons/Brewery/wiki/Recipes
 
-To brew: place a heat source beneath a cauldron, place water and ingredients in a cauldron, and boil for the proper time. Check how long the brew has been boiling by right-clicking the cauldron with a clock. After distilling and/or aging (if distilling and/or aging is necessary) seal the brew with a sealing table (made by arranging 4 wooden planks as if making a crafting table, but with two glass bottles above the 4 planks).
+To brew: place a heat source beneath a cauldron, place water and ingredients in a cauldron, and boil for the proper time. Check how long the brew has been boiling by right-clicking the cauldron with a clock. When the alcohol has brewed long enough, collect it with glass bottles. If aging is necessary, place it in the proper barrel. If distilling is necessary, place the alcohol in a brewing stand with glow stone dust above it. After distilling and/or aging (if distilling and/or aging is necessary) seal the brew with a sealing table (made by arranging 4 wooden planks as if making a crafting table, but with two glass bottles above the 4 planks).
 
 1. Beer: 6 wheat, 8 minutes, no distill, 3 years, any wood.
 
